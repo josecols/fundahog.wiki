@@ -7,7 +7,7 @@ El backend del sistema está programado en Python y hace uso del framework Web [
 ***
 
 ###[Ayuda](../tree/master/ayuda)
-La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayuda/models.py), el modelo Seccion. Este modelo está definido de la siguiente manera:
+La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayuda/models.py#L14), el modelo Seccion. Este modelo está definido de la siguiente manera:
 * **Titulo**. Título de la sección de ayuda que será mostrado al usuario.
 * **Contenido**. Contenido explicativo, soporta completamente HTML.
 * **Video**. URL del vídeo explicativo, este debe estar alojado en youtube. (Opcional).
