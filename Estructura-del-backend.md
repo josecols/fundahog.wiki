@@ -7,4 +7,4 @@ El backend del sistema está programado en Python y hace uso del framework Web [
 ###[Ayuda](../tree/master/ayuda)
 La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayuda/models.py), el modelo Seccion. Este modelo está definido de la siguiente manera:
 * titulo
-** prueba
+*  prueba
