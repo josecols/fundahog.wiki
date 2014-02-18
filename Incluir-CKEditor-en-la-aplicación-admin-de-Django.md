@@ -4,14 +4,14 @@ CKEditor está configurado para sustituir el elemento con ID 'id_contenido'. Por
 
 Además, se debe indicar qué media (archivos JavaScript) deben ser incluidos por la aplicación admin de Django para el funcionamiento de CKEditor. Para hacer esto se debe escribir en el archivo `admin.py` de la aplicación lo siguiente:
 
-`class ModeloAdmin(admin.ModelAdmin):`
+class ModeloAdmin(admin.ModelAdmin):
 
-    `form = ModeloForm`
+    form = ModeloForm
 
-    `class Media:`
+    class Media:
 
-        `js = ('/static/js/ckeditor/ckeditor.js',`
-              `'/static/js/ckeditor/init.js')`
+        js = ('/static/js/ckeditor/ckeditor.js',
+              '/static/js/ckeditor/init.js')
 
 
-`admin.site.register(Modelo, ModeloAdmin)`
+admin.site.register(Modelo, ModeloAdmin)
