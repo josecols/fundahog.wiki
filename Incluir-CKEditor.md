@@ -22,8 +22,9 @@ admin.site.register(Modelo, ModeloAdmin)
 El sistema administrativo desarrollado para este proyecto se activa automáticamente al visualizar la página como un usuario con privilegios. Este sistema ofrece dos modos de edición, el inline que es usado para modificar modelos y el clásico que es usado para agregar modelos (_Ver Figura 1_).
 
 ![](http://imagenhost.com.ve/viewimage/298/)
-_**Figura 1**. Sistema administrativo de FUNDAHOG, creación de una nueva entrada_
+_**Figura 1**. Sistema administrativo de FUNDAHOG, creación de una nueva entrada._
 
+####Modo clásico
 Para activar el editor en su modo clásico se debe hacer lo siguiente:
 ```javascript
 $(document).ready(function () {
@@ -31,3 +32,5 @@ $(document).ready(function () {
 });
 ```
 Donde `id_del_elemento_a_reemplazar` es el elemento cuyo contenido será editado con CKEditor. Es importante mencionar que el campo del modelo debe manejarse teniendo en cuenta que su contenido es texto HTML.
+
+####Modo inline
