@@ -16,5 +16,14 @@ La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayu
 * **Editado**. Almacena la fecha en la cual se realizó la última modificación de la sección. (No modificable). 
 
 ###[Blog](../tree/master/blog)
+Esta aplicación se compone por dos [modelos](../tree/master/blog/models.py). Los mismos se estructuran de la siguiente forma:
+
+####Entrada
+* **Titulo**. Título de la publicación o noticia que será mostrado al usuario.
+* **Contenido**. Contenido explicativo, soporta completamente HTML.
+* **Video**. URL del vídeo explicativo, este debe estar alojado en youtube. (Opcional).
+* **Archivo**. Archivo PDF de la sección de ayuda. Un futuro desarrollo podría ser su generación automática a partir del contenido. (Opcional).
+* **Slug**. Título de la sección en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+* **Editado**. Almacena la fecha en la cual se realizó la última modificación de la sección. (No modificable). 
 
 ###[Portal](../tree/master/portal)
