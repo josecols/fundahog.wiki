@@ -18,12 +18,22 @@ La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayu
 ###[Blog](../tree/master/blog)
 Esta aplicación se compone por dos [modelos](../tree/master/blog/models.py). Los mismos se estructuran de la siguiente forma:
 
+####Categoria
+* **Titulo**. Título de la publicación o noticia que será mostrado al usuario.
+* **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
+* **Categorias**. Categorías del blog en la que se ubica la entrada.
+* **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
+* **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
+* **Creado**. Almacena la fecha y fecha en la cual se realizó publicación de la entrada. (No modificable). 
+* **Slug**. Título de la entrada en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+
 ####Entrada
 * **Titulo**. Título de la publicación o noticia que será mostrado al usuario.
-* **Contenido**. Contenido explicativo, soporta completamente HTML.
-* **Video**. URL del vídeo explicativo, este debe estar alojado en youtube. (Opcional).
-* **Archivo**. Archivo PDF de la sección de ayuda. Un futuro desarrollo podría ser su generación automática a partir del contenido. (Opcional).
-* **Slug**. Título de la sección en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
-* **Editado**. Almacena la fecha en la cual se realizó la última modificación de la sección. (No modificable). 
+* **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
+* **Categorias**. Categorías del blog en la que se ubica la entrada.
+* **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
+* **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
+* **Creado**. Almacena la fecha y fecha en la cual se realizó publicación de la entrada. (No modificable). 
+* **Slug**. Título de la entrada en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
 
 ###[Portal](../tree/master/portal)
