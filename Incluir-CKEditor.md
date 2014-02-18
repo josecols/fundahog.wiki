@@ -29,7 +29,7 @@ Para activar el editor en su modo clásico, primero se debe incluir el archivo J
 ```html
 <script defer src="{{STATIC_URL}}js/ckeditor/ckeditor.js"></script>
 ```
- Luego en el archivo de la aplicación, que debe ser nombrado `fundahog.aplicacion.js`, se debe incluir el siguiente código JavaScript (Todas las páginas incluyen jQuery):
+Luego en el archivo de la aplicación, que debe ser nombrado `fundahog.nombre_aplicacion.js`, se debe incluir el siguiente código JavaScript (todas las vistas incluyen jQuery):
 ```javascript
 $(document).ready(function () {
     ckeditor = CKEDITOR.replace('id_del_elemento_a_reemplazar');
