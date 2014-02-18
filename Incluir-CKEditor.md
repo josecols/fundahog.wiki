@@ -20,4 +20,4 @@ admin.site.register(Modelo, ModeloAdmin)
 
 ###Incluir CKEditor en el sistema administrativo de FUNDAHOG
 El sistema administrativo desarrollado para este proyecto se activa automáticamente al visualizar la página como usuario con privilegios. 
-![](http://imagenhost.com.ve/viewimage/299/)
+![](http://imagenhost.com.ve/viewimage/298/)
