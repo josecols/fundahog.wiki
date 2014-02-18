@@ -25,7 +25,11 @@ El sistema administrativo desarrollado para este proyecto se activa automáticam
 _**Figura 1**. Sistema administrativo de FUNDAHOG, creación de una nueva entrada._
 
 ####Modo clásico
-Para activar el editor en su modo clásico se debe hacer lo siguiente:
+Para activar el editor en su modo clásico, primero se debe incluir el archivo JavaScript de CKEditor en el template de Django:
+```html
+<script defer src="{{STATIC_URL}}js/ckeditor/ckeditor.js"></script>
+```
+ Luego en el archivo de la aplicación, que debe ser nombrado `fundahog.aplicacion.js`, se debe incluir el siguiente código JavaScript (Todas las páginas incluyen jQuery):
 ```javascript
 $(document).ready(function () {
     ckeditor = CKEDITOR.replace('id_del_elemento_a_reemplazar');
