@@ -19,18 +19,13 @@ La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayu
 Esta aplicación se compone por dos [modelos](../tree/master/blog/models.py). Los mismos se estructuran de la siguiente forma:
 
 ####Categoria
-* **Titulo**. Título de la publicación o noticia que será mostrado al usuario.
-* **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
-* **Categorias**. Categorías del blog en la que se ubica la entrada.
-* **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
-* **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
-* **Creado**. Almacena la fecha y fecha en la cual se realizó publicación de la entrada. (No modificable). 
-* **Slug**. Título de la entrada en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+* **Descripcion**. La descripción permite agrupar entradas cuyo contenido tiene su idea principal en común.
+* **Slug**. Descripción de la categoría en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
 
 ####Entrada
 * **Titulo**. Título de la publicación o noticia que será mostrado al usuario.
 * **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
-* **Categorias**. Categorías del blog en la que se ubica la entrada.
+* **Categorias**. Categorías del blog en la que se ubica la entrada. Referencia al modelo definido arriba.
 * **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
 * **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
 * **Creado**. Almacena la fecha y fecha en la cual se realizó publicación de la entrada. (No modificable). 
