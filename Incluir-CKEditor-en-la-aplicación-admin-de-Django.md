@@ -1,0 +1,2 @@
+CKEeditor está configurado para sustituir el elemento con ID 'id_contenido'. Por lo tanto, al definir el modelo el campo que se desea tenga la capacidad ofrecida por este editor debe definirse de la siguiente forma:
+`contenido = models.TextField()`
