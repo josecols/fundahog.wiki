@@ -4,79 +4,90 @@ El backend del sistema está programado en Python y hace uso del framework Web [
 * **Blog**. En esta aplicación se encuentran únicamente los componentes que permiten la gestión de noticias (entradas) de la fundación.
 * **Portal**. Es la aplicación principal del proyecto. Contiene las funciones que facilitan la comunicación con el cliente, la paginación, el manejo de archivos, entre otras, las cuales son usadas en las dos aplicaciones mencionadas anteriormente. Además, sus componentes permiten la administración de la mayor parte del sitio.
 
-├───ayuda
-├───blog
-│   └───templatetags
-├───fundahog
-│   ├───media
-│   │   └───uploads
-│   │       ├───eventos
-│   │       ├───imagenes
-│   │       ├───libros
-│   │       │   └───portadas
-│   │       └───programas
-│   │           └───portadas
-│   ├───static
-│   │   ├───admin
-│   │   │   ├───css
-│   │   │   ├───img
-│   │   │   │   └───gis
-│   │   │   └───js
-│   │   │       └───admin
-│   │   ├───css
-│   │   ├───fonts
-│   │   ├───img
-│   │   │   └───fancybox
-│   │   └───js
-│   │       ├───ckeditor
-│   │       │   ├───adapters
-│   │       │   ├───lang
-│   │       │   ├───plugins
-│   │       │   │   ├───a11yhelp
-│   │       │   │   │   └───dialogs
-│   │       │   │   │       └───lang
-│   │       │   │   ├───about
-│   │       │   │   │   └───dialogs
-│   │       │   │   │       └───hidpi
-│   │       │   │   ├───clipboard
-│   │       │   │   │   └───dialogs
-│   │       │   │   ├───dialog
-│   │       │   │   ├───fakeobjects
-│   │       │   │   │   └───images
-│   │       │   │   ├───image
-│   │       │   │   │   ├───dialogs
-│   │       │   │   │   └───images
-│   │       │   │   ├───link
-│   │       │   │   │   ├───dialogs
-│   │       │   │   │   └───images
-│   │       │   │   │       └───hidpi
-│   │       │   │   ├───magicline
-│   │       │   │   │   └───images
-│   │       │   │   │       └───hidpi
-│   │       │   │   ├───pastefromword
-│   │       │   │   │   └───filter
-│   │       │   │   ├───scayt
-│   │       │   │   │   └───dialogs
-│   │       │   │   ├───specialchar
-│   │       │   │   │   └───dialogs
-│   │       │   │   │       └───lang
-│   │       │   │   ├───table
-│   │       │   │   │   └───dialogs
-│   │       │   │   ├───tabletools
-│   │       │   │   │   └───dialogs
-│   │       │   │   ├───wsc
-│   │       │   │   │   └───dialogs
-│   │       │   │   └───youtube
-│   │       │   │       └───images
-│   │       │   └───skins
-│   │       │       └───moono
-│   │       │           └───images
-│   │       │               └───hidpi
-│   │       └───datetimepicker
-│   └───templates
-│       └───admin
-└───portal
-    └───fixtures
++---.settings
++---ayuda
++---blog
+|   \---templatetags
++---fundahog
+|   +---media
+|   |   \---uploads
+|   |       +---eventos
+|   |       +---imagenes
+|   |       +---libros
+|   |       |   \---portadas
+|   |       \---programas
+|   |           \---portadas
+|   +---static
+|   |   +---admin
+|   |   |   +---css
+|   |   |   +---img
+|   |   |   |   \---gis
+|   |   |   \---js
+|   |   |       \---admin
+|   |   +---css
+|   |   +---fonts
+|   |   +---img
+|   |   |   \---fancybox
+|   |   \---js
+|   |       +---ckeditor
+|   |       |   +---adapters
+|   |       |   +---lang
+|   |       |   +---plugins
+|   |       |   |   +---a11yhelp
+|   |       |   |   |   \---dialogs
+|   |       |   |   |       \---lang
+|   |       |   |   +---about
+|   |       |   |   |   \---dialogs
+|   |       |   |   |       \---hidpi
+|   |       |   |   +---clipboard
+|   |       |   |   |   \---dialogs
+|   |       |   |   +---dialog
+|   |       |   |   +---fakeobjects
+|   |       |   |   |   \---images
+|   |       |   |   +---image
+|   |       |   |   |   +---dialogs
+|   |       |   |   |   \---images
+|   |       |   |   +---link
+|   |       |   |   |   +---dialogs
+|   |       |   |   |   \---images
+|   |       |   |   |       \---hidpi
+|   |       |   |   +---magicline
+|   |       |   |   |   \---images
+|   |       |   |   |       \---hidpi
+|   |       |   |   +---pastefromword
+|   |       |   |   |   \---filter
+|   |       |   |   +---scayt
+|   |       |   |   |   \---dialogs
+|   |       |   |   +---specialchar
+|   |       |   |   |   \---dialogs
+|   |       |   |   |       \---lang
+|   |       |   |   +---table
+|   |       |   |   |   \---dialogs
+|   |       |   |   +---tabletools
+|   |       |   |   |   \---dialogs
+|   |       |   |   +---wsc
+|   |       |   |   |   \---dialogs
+|   |       |   |   \---youtube
+|   |       |   |       \---images
+|   |       |   \---skins
+|   |       |       \---moono
+|   |       |           \---images
+|   |       |               \---hidpi
+|   |       \---datetimepicker
+|   \---templates
+|       \---admin
++---out
+|   +---assets
+|   |   +---css
+|   |   +---img
+|   |   +---js
+|   |   \---vendor
+|   |       \---prettify
+|   +---classes
+|   +---files
+|   \---modules
+\---portal
+    \---fixtures
 
 ***
 
