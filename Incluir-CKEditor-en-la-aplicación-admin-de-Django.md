@@ -1,7 +1,7 @@
 CKEditor está configurado para sustituir el elemento con ID 'id_contenido'. Por lo tanto al definir el modelo, el campo que se desea que tenga la capacidad ofrecida por este editor debe definirse de la siguiente forma:
 
 ```python
-contenido = models.TextField()
+contenido = models.TextField()```
 
 Además, se debe indicar qué media (archivos JavaScript) deben ser incluidos por la aplicación admin de Django para el funcionamiento de CKEditor. Para hacer esto se debe escribir en el archivo `admin.py` de la aplicación lo siguiente:
 ```python
