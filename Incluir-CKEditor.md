@@ -43,7 +43,7 @@ Este modo crea un editor sobre el contenido al hacer clic sobre el mismo. Al igu
 <script defer src="{{STATIC_URL}}js/ckeditor/ckeditor.js"></script>
 ```
 
-Además, en el contenedor del _template _el valor del atributo `contenteditable` debe ser `true`. P. ej.
+Además, en el contenedor del _template_ el valor del atributo `contenteditable` debe ser `true`. P. ej.
 ```html
 <div id="contenido" contenteditable="true">
     {{contenido|safe}}
