@@ -38,3 +38,14 @@ $(document).ready(function () {
 Donde `id_del_elemento_a_reemplazar` es el elemento cuyo contenido será editado con CKEditor. Es importante mencionar que el campo del modelo debe manejarse teniendo en cuenta que su contenido es texto HTML.
 
 ####Modo inline
+Este modo crea un editor sobre el contenido al hacer clic sobre el mismo. Al igual que en el modo clásico se debe incluir el archivo JavaScript de CKEditor en el template de Django:
+```html
+<script defer src="{{STATIC_URL}}js/ckeditor/ckeditor.js"></script>
+```
+
+Además, en el contenedor del template el valor del atributo `contenteditable` debe ser `true`. P. ej.
+```html
+<div id="contenido-html" contenteditable="true">
+    {{entrada.contenido|safe}}
+</div>
+```
