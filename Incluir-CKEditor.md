@@ -35,7 +35,7 @@ $(document).ready(function () {
     ckeditor = CKEDITOR.replace('id_del_elemento_a_reemplazar');
 });
 ```
-Donde `id_del_elemento_a_reemplazar` es el elemento cuyo contenido será editado con CKEditor. Es importante mencionar que el campo del modelo debe manejarse teniendo en cuenta que su contenido es texto HTML.
+Donde `id_del_elemento_a_reemplazar` es el elemento cuyo contenido será editado con CKEditor (normalmente un `textarea`). Es importante mencionar que el campo del modelo debe manejarse teniendo en cuenta que su contenido es texto HTML.
 
 ####Modo inline
 Este modo crea un editor sobre el contenido al hacer clic sobre el mismo. Al igual que en el modo clásico se debe incluir el archivo JavaScript de CKEditor en el template de Django:
