@@ -49,3 +49,4 @@ Además, en el contenedor del _template_ el valor del atributo `contenteditable`
     {{contenido|safe}}
 </div>
 ```
+Para que este editor sea más amigable al usuario y la implementación de la edición de un modelo sea más sencilla para el desarrollador, se puede incluir el archivo `fundahog.edicion.js` el cual se encarga de manejar eventos y la consulta con el servidor. Adicionalmente, se debe incluir la hoja de estilos `fundahog.inline.css`.
