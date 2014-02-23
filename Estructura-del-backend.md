@@ -31,7 +31,7 @@ Esta aplicación se compone por dos [modelos](../tree/master/blog/models.py). Lo
 * **Creado**. Almacena la fecha y hora en la cual se realizó publicación de la entrada. (No modificable). 
 
 ###[Portal](../tree/master/portal)
-Esta aplicación se compone por 12 [modelos](../tree/master/portal/models.py). Los mismos se definen de la siguiente forma:
+Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py). Los mismos se definen de la siguiente forma:
 
 ####Evento
 * **Titulo**. Título del evento que será mostrado al usuario.
