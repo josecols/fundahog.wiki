@@ -69,7 +69,7 @@ Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py).
 La razón del modelo con único campo es para permitir atributos `ManyToManyField` en oros modelos que requieran almacenar correos electrónicos.
 * **Correo**. Correo electrónico, la validación del campo es realizada por Django.
 
-####Organización
+####Organizacion
 * **Site**. Relación uno a uno con el sitio para limitar el número de instancias del modelo a uno.
 * **Direccion**. Almacena la dirección fiscal de la organización.
 * **Telefonos**. Conjunto de teléfonos de contacto. Este atributo referencia al modelo `Telefono`.
