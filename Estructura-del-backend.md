@@ -60,3 +60,7 @@ Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py).
 ####Galería
 * **Titulo**. Título de la galería que será mostrado al usuario.
 * **Albumes**. Conjunto de álbumes que asocia la galería. Este campo referencia al modelo anterior. 
+
+####Telefono
+* **Telefono**. Cadena de caracteres del número telefónico. Se valida mediante la siguiente expresión regular `^\d{3}-\d{3}-\d{4}$`.
+* **Principal**. Indica si el teléfono es un número principal. Un número marcado como principal aparecerá en la cabecera del sitio. 
