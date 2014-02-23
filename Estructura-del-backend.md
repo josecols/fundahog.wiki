@@ -27,7 +27,13 @@ Esta aplicación se compone por dos [modelos](../tree/master/blog/models.py). Lo
 * **Categorias**. Categorías del blog en la que se ubica la entrada. Referencia al modelo definido arriba.
 * **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
 * **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
-* **Creado**. Almacena la fecha y fecha en la cual se realizó publicación de la entrada. (No modificable). 
+* **Creado**. Almacena la fecha y hora en la cual se realizó publicación de la entrada. (No modificable). 
 * **Slug**. Título de la entrada en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
 
 ###[Portal](../tree/master/portal)
+####Evento
+* **Titulo**. Título del evento que será mostrado al usuario.
+* **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
+* **Portada**. Imagen que acompaña el evento, es utilizada para estilizar la visualización de la lista de eventos. Debe poseer un ancho y un alto de al menos 200px.
+* **Fecha**. Almacena la fecha y hora en la cual se va a realizar el evento.
+* **Slug**. Título del evento en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
