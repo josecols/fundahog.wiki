@@ -43,9 +43,7 @@ Esta aplicación se compone por 12 [modelos](../tree/master/portal/models.py). L
 ####Seccion
 * **Titulo**. Título de la sección que será mostrado al usuario.
 * **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
-* **Secciones**. Conjunto de subsecciones que integran y especifican la sección más general.
-* **Importante**. Determina si la entrada es importante o no. La entrada más reciente, marcada como importante, se visualiza en todo el sitio.
-* **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
+* **Secciones**. Conjunto de subsecciones que integran y especifican la sección más general. (Opcional).
 * **Slug**. Título de la sección en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
 * **Creado**. Almacena la fecha la cual se realizó publicación de la sección. (No modificable). 
 
