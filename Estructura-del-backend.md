@@ -5,7 +5,7 @@ El backend del sistema está programado en Python y hace uso del framework Web [
 * **Portal**. Es la aplicación principal del proyecto. Contiene las funciones que facilitan la comunicación con el cliente, la paginación, el manejo de archivos, entre otras, las cuales son usadas en las dos aplicaciones mencionadas anteriormente. Además, sus componentes permiten la administración de la mayor parte del sitio.
 
 ###[Ayuda](../tree/master/ayuda)
-La aplicación de ayuda está compuesta por un sólo [modelo](../tree/master/ayuda/models.py#L14), el modelo Seccion. Este modelo está definido de la siguiente manera:
+La aplicación de ayuda está compuesta por un solo [modelo](../tree/master/ayuda/models.py#L14), el modelo Seccion. Este modelo está definido de la siguiente manera:
 ####Seccion
 * **Titulo**. Título de la sección de ayuda que será mostrado al usuario.
 * **Contenido**. Contenido explicativo, soporta completamente HTML.
