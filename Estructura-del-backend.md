@@ -48,3 +48,8 @@ Esta aplicación se compone por 12 [modelos](../tree/master/portal/models.py). L
 * **Autor**. Usuario administrativo que realiza la publicación. (No modificable). (El usuario se extrae de la sesión).
 * **Slug**. Título de la sección en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
 * **Creado**. Almacena la fecha la cual se realizó publicación de la sección. (No modificable). 
+
+####Imagen
+* **Titulo**. Título de la imagen que será mostrado al usuario.
+* **Imagen**. Archivo de la imagen en el servidor. En la base de datos se almacena la ruta al archivo.
+* **Thumbnail**. Archivo del thumbnail de la imagen, su tamaño máximo es de 200x200 (px). La ruta estándar es la misma del atributo definido arriba, agregando al final del nombre (y antes de la extensión)`.thumbnail `.(No modificable). (Generado automáticamente a partir de la imagen).
