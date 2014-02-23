@@ -51,3 +51,12 @@ Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py).
 * **Titulo**. Título de la imagen que será mostrado al usuario.
 * **Imagen**. Archivo de la imagen en el servidor. En la base de datos se almacena la ruta al archivo.
 * **Thumbnail**. Archivo del thumbnail de la imagen, su tamaño máximo es de 200x200 (px). La ruta estándar es la misma del atributo definido arriba, agregando al final del nombre (y antes de la extensión) `.thumbnail `. (No modificable). (Generado automáticamente a partir de la imagen).
+
+####Album
+* **Titulo**. Título del álbum que será mostrado al usuario.
+* **Imagenes**. Conjunto de imágenes que asocia el álbum. Este campo referencia al modelo anterior.
+* **Creado**. Almacena la fecha la cual se creó el álbum. (No modificable). 
+
+####Galería
+* **Titulo**. Título de la galería que será mostrado al usuario.
+* **Albumes**. Conjunto de álbumes que asocia la galería. Este campo referencia al modelo anterior. 
