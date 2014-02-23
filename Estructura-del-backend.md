@@ -66,5 +66,13 @@ Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py).
 * **Principal**. Indica si el teléfono es un número principal. Un número marcado como principal aparecerá en la cabecera del sitio. 
 
 ####Correo
-La razón del modelo con único campo es para permitir atributos ManyToManyField en oros modelos que requieran almacenar correos.
-* **Correo**. Correo electronico, la validación del campo es realizada por Django.
+La razón del modelo con único campo es para permitir atributos `ManyToManyField` en oros modelos que requieran almacenar correos electrónicos.
+* **Correo**. Correo electrónico, la validación del campo es realizada por Django.
+
+####Organización
+* **Site**. Relación uno a uno con el sitio para limitar el número de instancias del modelo a uno.
+* **Direccion**. Almacena la dirección fiscal de la organización.
+* **Telefonos**. Conjunto de teléfonos de contacto. Este atributo referencia al modelo `Telefono`.
+* **Correos**. Conjunto de correos electrónicos de contacto. Este atributo referencia al modelo `Correo`.
+* **Twitter**. URL del perfil de la organización en Twitter.
+* **Facebook**. URL del perfil de la organización en Facebook.
