@@ -78,7 +78,7 @@ La razón del modelo con único campo es para permitir atributos `ManyToManyFiel
 * **Facebook**. URL del perfil de la organización en Facebook.
 
 ####Categoria
-Este modelo a pesar de tener los mismos atributos que el modelo `Categoria` de la aplicación `blog`, se maneja de forma separada para facilitar la expansión de ambos en forma separada. Ya que el primer modelo es utilizado para agrupar entradas y este tiene el propósito de agrupar libros.
+Este modelo a pesar de tener los mismos atributos que el modelo `Categoria` de la aplicación `blog`, se maneja de forma separada para facilitar la expansión independiente de ambos. Ya que, el primer modelo es utilizado para agrupar entradas y este tiene el propósito de agrupar libros.
 
 * **Descripcion**. La descripción permite agrupar libros cuyo contenido tiene su idea principal en común.
 * **Slug**. Descripción de la categoría en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
