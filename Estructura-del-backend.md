@@ -66,7 +66,7 @@ Esta aplicación se compone por doce [modelos](../tree/master/portal/models.py).
 * **Principal**. Indica si el teléfono es un número principal. Un número marcado como principal aparecerá en la cabecera del sitio. 
 
 ####Correo
-La razón del modelo con único campo es para permitir atributos `ManyToManyField` en oros modelos que requieran almacenar correos electrónicos.
+La razón del modelo con único campo es para permitir atributos `ManyToManyField` en otros modelos que requieran almacenar correos electrónicos.
 * **Correo**. Correo electrónico, la validación del campo es realizada por Django.
 
 ####Organizacion
@@ -90,3 +90,15 @@ Este modelo a pesar de tener los mismos atributos que el modelo `Categoria` de l
 * **Portada**. Imagen que acompaña la descripción del libro, es utilizada para estilizar la visualización de la lista de libros. Debe poseer un ancho y un alto de al menos 200px.
 * **Archivo**. Documento del libro, no se realiza restricción por extensión del archivo.
 * **Slug**. Título del libro en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+
+####Programa
+* **Titulo**. Título del programa que será mostrado al usuario.
+* **Contenido**. Contenido, soporta completamente HTML. El frontend ofrece una herramienta para agregar imágenes.
+* **Portada**. Imagen que acompaña la descripción del programa, es utilizada para estilizar la visualización de la lista de programas. Debe poseer un ancho y un alto de al menos 200px.
+* **Archivo**. Documento del programa, no se realiza restricción por extensión del archivo. (Opcional).
+* **Slug**. Título del programaen formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+
+####Mensaje
+* **Nombre**. Nombre del remitente que envía el mensaje, usuario de la página
+* **Correo**. Corre electrónico del remitente, la validación del campo es realizada por Django.
+* **Mensaje**. Mensaje del remitente.
