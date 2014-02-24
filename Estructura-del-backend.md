@@ -82,3 +82,11 @@ Este modelo a pesar de tener los mismos atributos que el modelo `Categoria` de l
 
 * **Descripcion**. La descripción permite agrupar libros cuyo contenido tiene su idea principal en común.
 * **Slug**. Descripción de la categoría en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
+
+####Libro
+* **Titulo**. Título del libro que será mostrado al usuario.
+* **Descripcion**. Descripción breve del contenido del libro. No soporta texto HTML.
+* **Categorias**. Categorías del libro en las que se encuentra clasificado. Referencia al modelo definido arriba.
+* **Portada**. Imagen que acompaña la descripción del libro, es utilizada para estilizar la visualización de la lista de libros. Debe poseer un ancho y un alto de al menos 200px.
+* **Archivo**. Documento del libro, no se realiza restricción por extensión del archivo.
+* **Slug**. Título del libro en formato válido para URL, que mantiene las palabras claves en una forma amigable para los humanos. (No modificable). (Generado al crear una instancia del modelo).
