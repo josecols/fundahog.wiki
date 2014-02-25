@@ -7,9 +7,3 @@ El sistema está compuesto por varios módulos que permiten separar el desarroll
 |          |            |         | seccion_agregar   |               | fundahog.admin.js      |
 |          |            |         | seccion_modificar |               | fundahog.nosotros.js   |
 |          |            |         | seccion_borrar    |               |                        |
-|          |            |         |                   |               |                        |
-|          |            |         |                   |               |                        |
-|          |            |         |                   |               |                        |
-|          |            |         |                   |               |                        |
-|          |            |         |                   |               |                        |
-|          |            |         |                   |               |                        |
