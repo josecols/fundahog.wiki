@@ -1,1 +1,3 @@
 La Wiki es una guía para futuros desarrolladores del proyecto. El sistema, debido a que usa Django en su desarrollo, emplea una arquitectura MVC ([ver convenciones de Django](https://docs.djangoproject.com/en/dev/faq/general/#django-appears-to-be-a-mvc-framework-but-you-call-the-controller-the-view-and-the-view-the-template-how-come-you-don-t-use-the-standard-names)) por lo que es importante la familiarización del programador con la misma.
+
+La Wiki define explicitamente las estructuras de datos manejadas por sistema. Esto puede ser consultado en la página [Estructura del backend](estructura).
