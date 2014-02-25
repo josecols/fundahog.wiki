@@ -1,1 +1,0 @@
-El frontend del proyecto
