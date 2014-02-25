@@ -9,6 +9,9 @@ El sistema está compuesto por varios módulos que permiten separar el desarroll
 | Eventos   | portal     | Evento                | eventos, evento, evento_agregar, evento_modificar, evento_borrar                                | eventos.html, evento.html                     | fundahog.eventos.js   |
 | Libros    | portal     | Libro, Categoria      | libros, libro, libros_busqueda, libro_agregar, libro_modificar, libro_borrar, categoria_agregar | libros.html, libros-busqueda.html, libro.html | fundahog.libros.js    |
 | Galería   | portal     | Galeria, Imagen       | galeria, imagen_agregar, imagen_borrar                                                          | galeria.html                                  | fundahog.galeria.js   |
-| Ayuda     | ayuda      | Seccion               | ayuda                                                                                           |                                               |                       |
+| Ayuda     | ayuda      | Seccion               | ayuda                                                                                           | ayuda.html                                    |                       |
 
-Es importante destacar que la inclusión de archivos JavaScript varía si el usuario que visualiza la página es administrador. En el caso de que no sea administrador, todos los módulos incluyen `jquery-2.0.3.min.js` `fundahog.js`.
+Es importante destacar que la inclusión de archivos JavaScript varía si el usuario que visualiza la página es administrador. En el caso de que no sea administrador, todos los módulos incluyen únicamente `jquery-2.0.3.min.js` y `fundahog.js`.
+
+###Vistas comunes a todos los módulos
+Existen un conjunto de vistas que son utilizadas por todos los módulos del sistemas, estas se encuentran definidas en la aplicación `portal`, ya que es la aplicación principal.
