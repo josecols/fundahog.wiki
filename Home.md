@@ -2,6 +2,6 @@ La Wiki es una guía para futuros desarrolladores del proyecto. El sistema, debi
 
 La Wiki define explícitamente las estructuras de datos manejadas por sistema. Esto puede ser consultado en la página, [Estructura del backend](./Estructura-del-backend).
 
-El sistema está compuesto por varios módulos que permiten separar el desarrollo, la composición de los mismos se encuentra en la página, [Módulos](./Modulos).
+El sistema está compuesto por varios módulos que permiten separar el desarrollo, la composición de los mismos se encuentra en la página, [Módulos](./Módulos).
 
 Finalmente, se creó una guía para incluir CKEditor en cualquier módulo que se desarrolle. Se diseñaron componentes para que este proceso sea sencillo. Visitar [Incluir CKEditor](./Incluir-CKEditor).
