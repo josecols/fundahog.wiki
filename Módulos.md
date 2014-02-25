@@ -13,5 +13,5 @@ El sistema está compuesto por varios módulos que permiten separar el desarroll
 
 Es importante destacar que la inclusión de archivos JavaScript varía si el usuario que visualiza la página es administrador. En el caso de que no sea administrador, todos los módulos incluyen únicamente `jquery-2.0.3.min.js` y `fundahog.js`.
 
-###Vistas comunes a todos los módulos
+##Vistas comunes a todos los módulos
 Existen un conjunto de vistas que son utilizadas por todos los módulos del sistemas, estas se encuentran definidas en la aplicación `portal`, ya que es la aplicación principal.
