@@ -1,12 +1,11 @@
 El sistema está compuesto por varios módulos que permiten separar el desarrollo, especialmente en el frontend. A continuación, se define una tabla con los diferentes módulos y los componentes que integra tanto del backend como del frontend.
 
-| Módulo   | Aplicación | Modelos | Vistas                                                                | Templates     | Aplicaciones JS      |
-|----------|------------|---------|-----------------------------------------------------------------------|---------------|----------------------|
-| Nosotros | portal     | Seccion | nosotros, seccion, seccion_agregar, seccion_modificar, seccion_borrar | nosotros.html | fundahog.nosotros.js |
-|          |            |         |                                                                       | seccion.html  |                      |
-|          |            |         |                                                                       |               |                      |
-|          |            |         |                                                                       |               |                      |
-|          |            |         |                                                                       |               |                      |
-|          |            |         |                                                                       |               |                      |
-|          |            |         |                                                                       |               |                      |
-|          |            |         |                                                                       |               |                      |
+| Módulo   | Aplicación | Modelos            | Vistas                                                                                          | Templates                                   | Aplicaciones JS      |
+|----------|------------|--------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------|----------------------|
+| Nosotros | portal     | Seccion            | nosotros, seccion, seccion_agregar, seccion_modificar, seccion_borrar                           | nosotros.html, seccion.html                 | fundahog.nosotros.js |
+| Blog     | blog       | Entrada, Categoría | index, entrada, busqueda, entrada_agregar, entrada_modificar, entrada_borrar, categoria_agregar | blog.html, blog-busqueda.html, entrada.html | fundahog.blog.js     |
+|          |            |                    |                                                                                                 |                                             |                      |
+|          |            |                    |                                                                                                 |                                             |                      |
+|          |            |                    |                                                                                                 |                                             |                      |
+|          |            |                    |                                                                                                 |                                             |                      |
+|          |            |                    |                                                                                                 |                                             |                      |
