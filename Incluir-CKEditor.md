@@ -21,7 +21,7 @@ admin.site.register(Modelo, ModeloAdmin)
 ###Incluir CKEditor en el sistema administrativo de FUNDAHOG
 El sistema administrativo desarrollado para este proyecto se activa automáticamente al visualizar la página como un usuario con privilegios. Este sistema ofrece dos modos de edición, el inline que es usado para modificar registros y el clásico que es usado para agregar registros (_Ver Figura 1_). Ambos modos incluyen una herramienta que facilita agregar imágenes al contenido, las mismas pueden ser cargadas desde el computador o desde un _smartphone_ (incluso desde la cámara). 
 
-![](http://s13.postimg.org/y7eji9j86/Captura.jpg)
+![](http://nuevo.imagenhost.com.ve/images/54a6cc479bf46/Captura.PNG)
 _**Figura 1**. Sistema administrativo de FUNDAHOG, creación de una nueva entrada._
 
 ####Modo clásico
